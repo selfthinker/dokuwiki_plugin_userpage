@@ -1,10 +1,10 @@
 <?php
+
 /**
  * Slovak language file
  *
  * @license    GPL 2 (http://www.gnu.org/licenses/gpl.html)
+ *
+ * @author Wizzard <wizzardsk@gmail.com>
  */
-
-$lang['userpage']        = 'Stránka používateľa';
-
-//Setup VIM: ex: et ts=2 :
+$lang['userpage']              = 'Používateľská stránka';
