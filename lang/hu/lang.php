@@ -1,10 +1,9 @@
 <?php
 /**
- * Hungarian language file
+ * English language file for userpage plugin
  *
- * @license    GPL 2 (http://www.gnu.org/licenses/gpl.html)
+ * Translation credits:
+ * @author Szíjártó Levente Pál <szijartoleventepal@gmail.com>
  */
 
-$lang['userpage']        = 'Szerkesztoi lap';
-
-//Setup VIM: ex: et ts=2 :
+$lang['userpage'] = 'Saját szerkesztőlap';
